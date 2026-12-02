@@ -47,11 +47,10 @@ print("Ascending order:", scores)
 print("Highest score:", scores[-1])
 print("Lowest score:", scores[0])
 print("Students scoring above 50:", sum(1 for score in scores if score > 50))
-
+print("Average score:", sum(scores) / len(scores))
 target = int(input("Enter a score to search: "))
 if search(root, target):
     print("Score found")
 else:
     print("Score not found")
 
-print("Average score:", sum(scores) / len(scores))
