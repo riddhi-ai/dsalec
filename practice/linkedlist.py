@@ -59,6 +59,8 @@ s.update(10, 50)
 s.display()
 s.delete(20)
 s.display()
+
+
 # class Node:
 #     def __init__(self,data):
 #         self.data=data
