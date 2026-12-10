@@ -24,5 +24,5 @@ class Playlist:
 
 p = Playlist()
 p.add("Kesariya")
-p.add("Heeriye")
+p.add("Delicate")
 p.display()
