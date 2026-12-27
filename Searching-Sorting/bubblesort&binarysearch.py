@@ -4,6 +4,53 @@
           b. Create Binary_Search  Function to search any elements in the data set
 
 """
+def Bubble_Sort(a):
+    n = len(a)
+
+    for i in range(n-1):              #number of passes
+        for j in range(n-i-1):        #compare adjacent elements
+            if a[j] > a[j+1]:
+                temp = a[j]          #swap elements
+                a[j] = a[j+1]
+                a[j+1] = temp
+    return a
+
+def Binary_Search(a, key):
+    l = 0
+    h = len(a)-1
+
+    while l <= h:
+        m = (l+h)//2                 #find middle index
+
+        if a[m] == key:
+            return m                 #element found
+        elif a[m] < key:
+            l = m+1                  #to search right half
+        else:
+            h = m-1                  #to search left half
+
+    return -1                        #if element not found
+
+a = list(map(int, input("Enter elements: ").split()))
+
+a = Bubble_Sort(a)
+print("Sorted array:", a)
+
+key = int(input("Enter element to search: "))
+result = Binary_Search(a, key)
+
+if result == -1:
+    print("Element not found")
+else:
+    print("Element found at position:", result+1)
+
+
+
+
+
+
+
+"""
 class Node:
     def __init__(self, data, next=None):
         self.data = data
@@ -46,19 +93,16 @@ for x in reversed(list(map(int, input("Enter elements: ").split()))):
 # Sort linked list
 Bubble_Sort(h)
 
-# Convert sorted linked list into array
-a = []
+a = []                  #converted sorted linked list into array
 while h:
     a.append(h.data)
     h = h.next
 
 print("Sorted:", a)
-
-# Search element
 x = int(input("Enter search element: "))
 print("Index:", Binary_Search(a, x))
 
-
+"""
 
 
 
