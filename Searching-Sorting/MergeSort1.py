@@ -28,8 +28,8 @@ def Merge_Sort(a):
 
     return result + left + right
 
-# a = list(map(int, input("Enter elements: ").split()))
-a=[28, 17, 44, 5, 10, 81, 11]
+a = list(map(int, input("Enter elements: ").split()))
+# a=[28, 17, 44, 5, 10, 81, 11]
 print("Sorted:", Merge_Sort(a))
 print("Partitions:", p)
 print("Comparisons:", c)
